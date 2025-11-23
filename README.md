@@ -1,257 +1,112 @@
 # .NET Clean Architecture Template
 
-A production-grade, opinionated starter template for building **modular, testable, cloud-ready microservices** using **.NET** and **Clean Architecture** principles.
+A production-ready starter template for building modular and testable .NET applications using Clean Architecture.
 
-> **Goal:** Give teams a solid, enterprise-friendly foundation so they can focus on business logic instead of repeatedly reinventing architecture, patterns, and boilerplate.
-
----
-
-## 🧱 Core Principles
-
-This template is built around a few strong ideas:
-
-- **Clean Architecture** – business rules at the center, independent of frameworks and infrastructure.
-- **Separation of Concerns** – clear layering: **API → Application → Domain → Infrastructure**.
-- **Dependency Inversion** – outer layers depend on inner layers, not the other way around.
-- **Testability** – most business logic lives in **Application** and **Domain**, which are easy to unit test.
-- **Cloud-Ready** – the layout is container-friendly and Kubernetes-ready.
-- **Evolution-Friendly** – easy to add new features, integrations, or delivery mechanisms without breaking core domain logic.
+This template gives you a solid foundation for building enterprise-grade services, so you can focus on business logic instead of boilerplate.
 
 ---
 
-## 🏗️ High-Level Architecture
+## Core Principles
 
-The template follows a classic Clean Architecture layering:
+This template is built on a few key ideas:
 
-```text
-+---------------------------+
-|         API Layer         |  -> ASP.NET Core (Controllers / Minimal APIs)
-+---------------------------+
-            |
-            v
-+---------------------------+
-|     Application Layer     |  -> Use Cases, DTOs, Services, CQRS, Validators
-+---------------------------+
-            |
-            v
-+---------------------------+
-|       Domain Layer        |  -> Entities, Value Objects, Domain Events
-+---------------------------+
-            |
-            v
-+---------------------------+
-|    Infrastructure Layer   |  -> EF Core / Dapper, Repos, External Services
-+---------------------------+
+- **Clean Architecture:** Business logic is the core, independent of frameworks and infrastructure.
+- **Separation of Concerns:** A clear and logical project structure: `Api`, `Application`, `Domain`, and `Infrastructure`.
+- **Dependency Inversion:** Dependencies flow inward. Outer layers depend on inner layers, not the other way around.
+- **Testability:** The most critical logic (Application and Domain) is easy to unit test without external dependencies.
 
-Mermaid View
-flowchart TD
-  API[API Layer<br/>ASP.NET Core] --> APP[Application Layer<br/>Use Cases, CQRS]
-  APP --> DOM[Domain Layer<br/>Entities, Value Objects, Events]
-  APP --> INFRA[Infrastructure Layer<br/>DB, External APIs, Messaging]
+---
 
+## Project Structure
 
-API: Handles HTTP, authentication, DTOs and request/response mapping.
+The solution is organized into four main projects, following Clean Architecture principles:
 
-Application: Orchestrates use cases; has no clue about database or transport details.
+```
+src/
+├── Api/              # ASP.NET Core API - The entry point for your application.
+├── Application/      # Contains all application logic, including use cases (CQRS), DTOs, and validation.
+├── Domain/           # Your core business models, entities, and domain-specific logic.
+└── Infrastructure/   # Implements external concerns like databases, file systems, or external APIs.
+```
 
-Domain: Pure business rules. No external dependencies.
+**Dependency Flow:**
 
-Infrastructure: DB access, integrations, messaging, file systems, etc.
+`Api` → `Application` → `Domain`
 
-📂 Project Structure
+The `Infrastructure` layer implements interfaces defined in the `Application` layer, keeping it decoupled from the core logic.
 
-A typical layout:
+---
 
-dotnet-clean-architecture-template/
-├── src/
-│   ├── Api/                  # ASP.NET Core API (presentation)
-│   ├── Application/          # Use cases, DTOs, CQRS, interfaces
-│   ├── Domain/               # Entities, Value Objects, Domain Events
-│   └── Infrastructure/       # EF Core, Repositories, external services
-│
-├── tests/
-│   ├── UnitTests/            # Pure unit tests (Domain + Application)
-│   └── IntegrationTests/     # API + Infrastructure tests
-│
-├── docs/
-│   ├── architecture.md       # Deep dive into the architecture
-│   └── conventions.md        # Coding & project conventions
-│
-├── docker-compose.yml        # Local dev stack (optional)
-├── Dockerfile                # Service containerization
-└── README.md
+## Tech Stack
 
+- **.NET 9** (or latest LTS)
+- **ASP.NET Core** for the API layer
+- **MediatR** for implementing the CQRS pattern
+- **FluentValidation** for request validation
+- **AutoMapper** for object-to-object mapping
+- **NUnit** for testing
 
-You can adjust the structure to your own taste, but the direction of dependencies should stay the same:
+---
 
-Api → depends on Application
+## Getting Started
 
-Application → depends on Domain and abstractions in Infrastructure
+1.  **Clone the repository:**
 
-Domain → depends on nothing
+    ```bash
+    git clone https://github.com/Debasnan10/dotnet-clean-architecture-template.git
+    cd dotnet-clean-architecture-template
+    ```
 
-Infrastructure → depends on Application (for interfaces) and Domain (for models)
+2.  **Restore and build the solution:**
 
-🛠️ Tech Stack
+    ```bash
+    dotnet restore
+    dotnet build
+    ```
 
-Language & Runtime
+3.  **Run the API:**
+    ```bash
+    dotnet run --project src/Api/CleanArchitecture.Api.csproj
+    ```
+    The API will be available at `http://localhost:5000`, and you can access the Swagger UI at `http://localhost:5000/swagger`.
 
-.NET 8 (or latest LTS)
+---
 
-C#
+## How to Add a New Feature
 
-API
+This template is designed to make adding new features straightforward. For a detailed walkthrough, see the [architecture documentation](docs/architecture.md).
 
-ASP.NET Core (Controllers / Minimal APIs)
+Here’s a quick example for a "Create Customer" feature:
 
-FluentValidation / custom validation (optional)
+1.  **Domain:** Define the `Customer` entity.
+2.  **Application:**
+    - Create a `CreateCustomerCommand`.
+    - Implement a `CreateCustomerCommandHandler` to process the command.
+    - Define an `ICustomerRepository` interface for persistence.
+3.  **Infrastructure:** Implement the `ICustomerRepository` using your preferred data store (e.g., Entity Framework Core).
+4.  **API:** Create an endpoint in a controller that sends the `CreateCustomerCommand` to MediatR.
 
-Data Access
+---
 
-EF Core or Dapper (replace sample implementation as needed)
+## Testing
 
-Repository & Unit of Work patterns (where appropriate)
+The solution includes two test projects:
 
-Patterns
+- `tests/UnitTests`: For testing the `Domain` and `Application` layers.
+- `tests/IntegrationTests`: For testing the `Api` and `Infrastructure` layers.
 
-Clean Architecture
+You can run all tests with the following command:
 
-CQRS (queries vs commands)
-
-MediatR (optional) for in-process messaging
-
-Domain Events for side effects
-
-DevOps & Observability (recommended)
-
-Docker / Docker Compose
-
-Health checks (/health endpoints)
-
-OpenTelemetry (traces/metrics/logs)
-
-Serilog / structured logging
-
-🚀 Getting Started
-1. Clone the repo
-git clone https://github.com/<your-username>/dotnet-clean-architecture-template.git
-cd dotnet-clean-architecture-template
-
-2. Restore & build
-dotnet restore
-dotnet build
-
-3. Run the API
-
-Assuming the API project is at src/Api:
-
-dotnet run --project src/Api/Api.csproj
-
-
-By default, the API will start on https://localhost:5001 or https://localhost:7042 depending on your profile.
-
-🧪 Testing
-
-The template is designed so that most of the business logic is testable without hitting the network or database.
-
-Example test setup:
-
+```bash
 dotnet test
+```
 
+---
 
-Recommended testing strategy:
+## License
 
-Unit tests -> tests/UnitTests
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-Domain entities
+```
 
-Application services / handlers
-
-Integration tests -> tests/IntegrationTests
-
-API endpoints (using WebApplicationFactory or similar)
-
-Repository calls against a test database (e.g., Testcontainers + Postgres)
-
-🧩 How to Add a New Feature
-
-Example: “Create Customer” feature.
-
-Domain (Domain project)
-
-Add Customer entity and any value objects (e.g. Email).
-
-Application (Application project)
-
-Add CreateCustomerCommand + CreateCustomerHandler.
-
-Add DTOs / request models if needed.
-
-Add interface in Application for persistence, e.g. ICustomerRepository.
-
-Infrastructure (Infrastructure project)
-
-Implement ICustomerRepository with EF Core / Dapper.
-
-Add migrations if using EF Core.
-
-API (Api project)
-
-Add endpoint POST /customers that maps HTTP request → CreateCustomerCommand.
-
-Return proper HTTP status codes and problem details on errors.
-
-Tests
-
-Add unit tests for Customer entity and CreateCustomerHandler.
-
-Add integration test for POST /customers.
-
-Check docs/architecture.md for a more detailed walkthrough.
-
-🔍 Clean Architecture in Practice
-
-In this template, dependencies flow inward:
-
-API knows about Application contracts, not implementation details.
-
-Application only depends on Domain and abstractions for infrastructure.
-
-Domain depends on nothing else.
-
-This allows you to:
-
-Swap out data access (e.g., in-memory → Postgres → another DB).
-
-Change how external services are called (e.g., HTTP → gRPC → message bus) without breaking business logic.
-
-Run rich tests at the Application/Domain level without infrastructure.
-
-For a deeper explanation, see docs/architecture.md.
-
-📦 Docker & Containerization
-
-Basic example (simplified):
-
-docker build -t dotnet-clean-arch-template .
-docker run -p 8080:8080 dotnet-clean-arch-template
-
-
-You can plug this into Kubernetes later using the same image.
-
-✅ Roadmap Ideas
-
-Add OpenAPI/Swagger configuration + sample auth.
-
-Integrate Serilog + OpenTelemetry.
-
-Integrate a real database (Postgres) with EF Core or Dapper.
-
-Add background worker service (e.g., src/Worker) for jobs and messaging.
-
-Add sample CI/CD pipeline (GitHub Actions) for build + test + docker push.
-
-🧾 License
-
-You can add your chosen license here (MIT, Apache-2.0, etc.) depending on how you plan to share this template.
 ```
