@@ -1,9 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "JhQXfEFYhNQ=",
+  "dgSpecHash": "jsozSC/cN3k=",
   "success": true,
   "projectFilePath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Infrastructure/CleanArchitecture.Infrastructure.csproj",
   "expectedPackageFiles": [
+    "/Users/debasnansingh/.nuget/packages/fluentvalidation/11.11.0/fluentvalidation.11.11.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/fluentvalidation.aspnetcore/11.3.1/fluentvalidation.aspnetcore.11.3.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/fluentvalidation.dependencyinjectionextensions/11.11.0/fluentvalidation.dependencyinjectionextensions.11.11.0.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/mediatr/13.1.0/mediatr.13.1.0.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.9.0.0-rc.2.24474.1.nupkg.sha512",
