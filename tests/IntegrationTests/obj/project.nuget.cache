@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "E/PdigzD7Wk=",
+  "dgSpecHash": "5GbOwLjYhZM=",
   "success": true,
   "projectFilePath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/tests/IntegrationTests/CleanArchitecture.IntegrationTests.csproj",
   "expectedPackageFiles": [
+    "/Users/debasnansingh/.nuget/packages/automapper/12.0.1/automapper.12.0.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/automapper.extensions.microsoft.dependencyinjection/12.0.1/automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/coverlet.collector/6.0.2/coverlet.collector.6.0.2.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/fluentvalidation/11.11.0/fluentvalidation.11.11.0.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/fluentvalidation.aspnetcore/11.3.1/fluentvalidation.aspnetcore.11.3.1.nupkg.sha512",
@@ -12,6 +14,7 @@
     "/Users/debasnansingh/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/microsoft.aspnetcore.openapi/9.0.4/microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/microsoft.codecoverage/17.12.0/microsoft.codecoverage.17.12.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.csharp/4.7.0/microsoft.csharp.4.7.0.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.9.0.0-rc.2.24474.1.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore.abstractions/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.abstractions.9.0.0-rc.2.24474.1.nupkg.sha512",
     "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore.analyzers/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.analyzers.9.0.0-rc.2.24474.1.nupkg.sha512",

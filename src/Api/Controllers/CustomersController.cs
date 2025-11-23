@@ -1,4 +1,5 @@
 using CleanArchitecture.Application.Features.Customers.Commands.CreateCustomer;
+using CleanArchitecture.Application.Features.Customers.Queries.GetCustomerById;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -13,6 +14,12 @@ public class CustomersController : ControllerBase
     public CustomersController(IMediator mediator)
     {
         _mediator = mediator;
+    }
+
+    [HttpGet("{id}")]
+    public async Task<ActionResult<CustomerDto>> Get(int id)
+    {
+        return await _mediator.Send(new GetCustomerByIdQuery { Id = id });
     }
 
     [HttpPost]
