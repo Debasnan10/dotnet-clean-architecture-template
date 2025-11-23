@@ -1,3 +1,7 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Documentation](https://img.shields.io/badge/documentation-view-blue.svg)](/docs)
+[![GitHub issues](https://img.shields.io/github/issues/Debasnan10/dotnet-clean-architecture-template)](https://github.com/Debasnan10/dotnet-clean-architecture-template/issues)
+
 # .NET Clean Architecture Template
 
 A production-ready starter template for building modular and testable .NET applications using Clean Architecture.
@@ -106,7 +110,3 @@ dotnet test
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-```
-
-```
