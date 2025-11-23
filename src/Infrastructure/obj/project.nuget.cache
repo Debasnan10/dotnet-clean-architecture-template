@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "dgSpecHash": "r7f4YhZW3rI=",
+  "success": true,
+  "projectFilePath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Infrastructure/CleanArchitecture.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/Users/debasnansingh/.nuget/packages/automapper/12.0.1/automapper.12.0.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/automapper.extensions.microsoft.dependencyinjection/12.0.1/automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/fluentvalidation/11.11.0/fluentvalidation.11.11.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/fluentvalidation.aspnetcore/11.3.1/fluentvalidation.aspnetcore.11.3.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/fluentvalidation.dependencyinjectionextensions/11.11.0/fluentvalidation.dependencyinjectionextensions.11.11.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/mediatr/13.1.0/mediatr.13.1.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.csharp/4.7.0/microsoft.csharp.4.7.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.9.0.0-rc.2.24474.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore.abstractions/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.abstractions.9.0.0-rc.2.24474.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore.analyzers/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.analyzers.9.0.0-rc.2.24474.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.entityframeworkcore.inmemory/9.0.0-rc.2.24474.1/microsoft.entityframeworkcore.inmemory.9.0.0-rc.2.24474.1.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.caching.abstractions/9.0.0-rc.2.24473.5/microsoft.extensions.caching.abstractions.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.caching.memory/9.0.0-rc.2.24473.5/microsoft.extensions.caching.memory.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.dependencyinjection/9.0.0-rc.2.24473.5/microsoft.extensions.dependencyinjection.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.0-rc.2.24473.5/microsoft.extensions.dependencyinjection.abstractions.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.logging/9.0.0-rc.2.24473.5/microsoft.extensions.logging.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.logging.abstractions/9.0.0-rc.2.24473.5/microsoft.extensions.logging.abstractions.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.options/9.0.0-rc.2.24473.5/microsoft.extensions.options.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.extensions.primitives/9.0.0-rc.2.24473.5/microsoft.extensions.primitives.9.0.0-rc.2.24473.5.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.identitymodel.abstractions/8.14.0/microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.14.0/microsoft.identitymodel.jsonwebtokens.8.14.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.identitymodel.logging/8.14.0/microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
+    "/Users/debasnansingh/.nuget/packages/microsoft.identitymodel.tokens/8.14.0/microsoft.identitymodel.tokens.8.14.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "CleanArchitecture.Infrastructure depends on Microsoft.EntityFrameworkCore.InMemory (>= 9.0.0-rc.2.24473.9) but Microsoft.EntityFrameworkCore.InMemory 9.0.0-rc.2.24473.9 was not found. Microsoft.EntityFrameworkCore.InMemory 9.0.0-rc.2.24474.1 was resolved instead.",
+      "libraryId": "Microsoft.EntityFrameworkCore.InMemory",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/tests/UnitTests/CleanArchitecture.UnitTests.csproj": {}
+  },
+  "projects": {
+    "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Application/CleanArchitecture.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Application/CleanArchitecture.Application.csproj",
+        "projectName": "CleanArchitecture.Application",
+        "projectPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Application/CleanArchitecture.Application.csproj",
+        "packagesPath": "/Users/debasnansingh/.nuget/packages/",
+        "outputPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/debasnansingh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/CleanArchitecture.Domain.csproj": {
+                "projectPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/CleanArchitecture.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.1, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/CleanArchitecture.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/CleanArchitecture.Domain.csproj",
+        "projectName": "CleanArchitecture.Domain",
+        "projectPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/CleanArchitecture.Domain.csproj",
+        "packagesPath": "/Users/debasnansingh/.nuget/packages/",
+        "outputPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/debasnansingh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/tests/UnitTests/CleanArchitecture.UnitTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/tests/UnitTests/CleanArchitecture.UnitTests.csproj",
+        "projectName": "CleanArchitecture.UnitTests",
+        "projectPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/tests/UnitTests/CleanArchitecture.UnitTests.csproj",
+        "packagesPath": "/Users/debasnansingh/.nuget/packages/",
+        "outputPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/tests/UnitTests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/debasnansingh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Application/CleanArchitecture.Application.csproj": {
+                "projectPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Application/CleanArchitecture.Application.csproj"
+              },
+              "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/CleanArchitecture.Domain.csproj": {
+                "projectPath": "/Users/debasnansingh/dotnet-architecture-template/dotnet-clean-architecture-template/src/Core/Domain/CleanArchitecture.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "NUnit": {
+              "target": "Package",
+              "version": "[4.2.2, )"
+            },
+            "NUnit.Analyzers": {
+              "target": "Package",
+              "version": "[4.4.0, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[4.6.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
